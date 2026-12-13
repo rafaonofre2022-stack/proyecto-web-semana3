@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio web institucional de Aroma Andino, cafetería de especialidad.">
+  <title>Aroma Andino | Cafetería de especialidad</title>
+  <style>
+    :root {
+      --cafe: #3b2417;
+      --crema: #fbf6ee;
+      --verde: #3f6b4f;
+      --dorado: #c8913a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+      color: #2a1c14;
+      background: var(--crema);
+    }
+    header {
+      background: var(--cafe);
+      color: var(--crema);
+      text-align: center;
+      padding: 2rem 1rem 1rem;
+    }
+    header h1 { margin: 0; font-size: 2.4rem; letter-spacing: .02em; }
+    header p { margin: .3rem 0 0; color: #e6d3b8; }
+    nav { background: var(--cafe); border-top: 1px solid #5a3a28; }
+    nav ul {
+      list-style: none; margin: 0; padding: .75rem 1rem;
+      display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center;
+    }
+    nav a { color: var(--crema); text-decoration: none; font-weight: bold; }
+    nav a:hover, nav a:focus { color: var(--dorado); text-decoration: underline; }
+    .contenedor {
+      max-width: 1100px; margin: 2rem auto; padding: 0 1rem;
+      display: grid; grid-template-columns: 1fr 280px; gap: 2rem;
+    }
+    main section, aside {
+      background: #fff; border-radius: 8px; padding: 1.5rem;
+      margin-bottom: 1.5rem; box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    }
+    h2 { color: var(--verde); margin-top: 0; }
+    img { max-width: 100%; height: auto; border-radius: 6px; }
+    iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; }
+    article { border-left: 4px solid var(--dorado); padding-left: 1rem; margin-bottom: 1rem; }
+    aside h2 { font-size: 1.2rem; }
+    footer { background: var(--cafe); color: var(--crema); text-align: center; padding: 1.5rem 1rem; }
+    footer p { margin: .2rem 0; }
+    a { color: var(--verde); }
+    @media (max-width: 800px) { .contenedor { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Aroma Andino</h1>
+    <p>Café de especialidad, cultivado y tostado con identidad local</p>
+  </header>
+
+  <nav aria-label="Menú principal">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#quienes-somos">Quiénes Somos</a></li>
+      <li><a href="#servicios">Servicios o Productos</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <div class="contenedor">
+
+    <main>
+
+      <!-- INICIO -->
+      <section id="inicio">
+        <h2>Inicio</h2>
+        <p>
+          Bienvenido a <strong>Aroma Andino</strong>, un emprendimiento dedicado a ofrecer café de
+          especialidad, postres artesanales y un espacio cómodo para compartir. Trabajamos de la mano
+          con productores locales para que cada taza cuente la historia de su origen.
+        </p>
+      </section>
+
+      <!-- QUIÉNES SOMOS -->
+      <section id="quienes-somos">
+        <h2>Quiénes Somos</h2>
+        <p>
+          Aroma Andino nació como un emprendimiento familiar con una idea sencilla: llevar a las mesas
+          de nuestra comunidad un café de calidad, preparado con dedicación y con respeto por el trabajo
+          de los agricultores. Seleccionamos granos de pequeñas fincas, cuidamos el proceso de tostado
+          y capacitamos a nuestro equipo para que cada bebida tenga el sabor y la presentación que
+          nuestros clientes merecen.
+        </p>
+        <p>
+          Nuestra misión es ofrecer productos frescos y de excelente sabor, creando un ambiente cálido
+          donde estudiantes, familias y profesionales puedan reunirse, trabajar o descansar. Nuestra
+          visión es convertirnos en la cafetería de referencia de la región, reconocida por su calidad,
+          su atención cercana y su compromiso con el comercio justo. Además, estamos desarrollando este
+          sitio web para que más personas conozcan nuestra propuesta, consulten nuestros productos y
+          se comuniquen con nosotros de forma rápida y sencilla.
+        </p>
+        <!-- Reemplaza la imagen por una foto de tu proyecto (por ejemplo: img/proyecto.jpg) -->
+        <img
+          src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400'%3E%3Crect width='800' height='400' fill='%233b2417'/%3E%3Ctext x='400' y='200' font-family='Georgia' font-size='48' fill='%23fbf6ee' text-anchor='middle'%3EAroma Andino%3C/text%3E%3Ctext x='400' y='250' font-family='Georgia' font-size='22' fill='%23c8913a' text-anchor='middle'%3ECaf%C3%A9 de especialidad%3C/text%3E%3C/svg%3E"
+          alt="Imagen representativa de la cafetería Aroma Andino"
+          width="800" height="400">
+      </section>
+
+      <!-- SERVICIOS O PRODUCTOS -->
+      <section id="servicios">
+        <h2>Servicios o Productos</h2>
+        <ul>
+          <li>Café de especialidad (espresso, americano, capuchino y latte)</li>
+          <li>Café en grano y molido por libra</li>
+          <li>Postres y pastelería artesanal</li>
+          <li>Desayunos y almuerzos ligeros</li>
+          <li>Pedidos para eventos y reuniones</li>
+        </ul>
+
+        <article>
+          <h3>Producto destacado: Café de origen</h3>
+          <p>Grano de altura con notas a chocolate y frutos secos, tostado en pequeños lotes.</p>
+        </article>
+        <article>
+          <h3>Servicio destacado: Catering para eventos</h3>
+          <p>Estación de café y bocaditos para reuniones, capacitaciones y celebraciones.</p>
+        </article>
+      </section>
+
+      <!-- VIDEO -->
+      <section id="video">
+        <h2>Conoce más sobre el café</h2>
+        <!-- Reemplaza VIDEO_ID por el código de tu video de YouTube.
+             Ejemplo: si el enlace es https://www.youtube.com/watch?v=abc123XYZ, el ID es abc123XYZ -->
+        <iframe
+          src="https://www.youtube.com/embed/VIDEO_ID"
+          title="Video relacionado con el proyecto"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <p><strong>Correo electrónico:</strong> <a href="mailto:contacto@aromaandino.com">contacto@aromaandino.com</a></p>
+        <p><strong>Teléfono:</strong> <a href="tel:+593999999999">+593 99 999 9999</a></p>
+        <p><strong>Dirección:</strong> Av. Principal y Calle Secundaria, Ecuador</p>
+        <p><strong>Redes sociales:</strong></p>
+        <ul>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <aside>
+      <h2>Información útil</h2>
+      <h3>Horario de atención</h3>
+      <p>Lunes a viernes: 7:00 – 20:00<br>Sábados y domingos: 8:00 – 18:00</p>
+      <h3>Promoción del mes</h3>
+      <p>Compra dos cafés y llévate un postre con 50 % de descuento.</p>
+      <h3>Datos relevantes</h3>
+      <p>Aceptamos pagos en efectivo y por transferencia. Contamos con servicio a domicilio.</p>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>Anderson Josué Abril Suárez</p>
+    <p>Desarrollo de Aplicaciones Web</p>
+    <p>&copy; 2026</p>
+  </footer>
+
+</body>
+</html>
